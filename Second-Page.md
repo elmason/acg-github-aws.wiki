@@ -1,3 +1,3 @@
 This is our Second page.
 
-[(Home|Home)]
+[(Home Page|home-page)]
