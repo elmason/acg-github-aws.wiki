@@ -1,3 +1,3 @@
 This is our third page.
 
-[[Home|Home]] | [[Second Page|second-page]]
+[[Home|home]] | [[Second Page|second-page]]
